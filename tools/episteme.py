@@ -22,7 +22,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "episteme"
-HOLDER = "Convective Numerical Systems LLC"
+HOLDER = "Convective Systems, L.L.C."
 CREDIT = "aetelier.xyz"
 CONTACT = "support@aetelier.xyz"
 REPO = "aetelierxyz/episteme"

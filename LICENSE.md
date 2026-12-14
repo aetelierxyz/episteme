@@ -2,12 +2,12 @@
 
 This repository holds material under different terms. No single license covers it.
 
-Convective Numerical Systems LLC is the copyright holder and the licensor of the tools, the summaries and every other part that is not a third-party work. aetelier.xyz is the name credited for the summaries.
+Convective Systems, L.L.C. is the copyright holder and the licensor of the tools, the summaries and every other part that is not a third-party work. aetelier.xyz is the name credited for the summaries.
 
 | Material | Path | License |
 |---|---|---|
-| Tools | `tools/` | [MIT](https://opensource.org/license/mit), © Convective Numerical Systems LLC |
-| Card summaries | text under `## Scientific Summary`, `## Engineering Summary`, `## Application Summary` in `works/*/card.md` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © Convective Numerical Systems LLC |
+| Tools | `tools/` | [MIT](https://opensource.org/license/mit), © Convective Systems, L.L.C. |
+| Card summaries | text under `## Scientific Summary`, `## Engineering Summary`, `## Application Summary` in `works/*/card.md` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © Convective Systems, L.L.C. |
 | Card front matter, citations, index, schema, documentation | front matter of `works/*/card.md`, `works/*/cite.bib`, `index/`, `schema/`, `.github/`, `CITATION.cff`, `*.md` | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Hosted works | `works/<id>/source.pdf`, `works/<id>/fulltext.md` | the license of the work, stated in `rights_license` and `rights_license_url` of its card |
 | Original abstracts | text under `## Abstract` in `works/*/card.md` | the terms in the `Source:` line under the abstract: the license of the work, or [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) for arXiv metadata |
@@ -16,15 +16,15 @@ Convective Numerical Systems LLC is the copyright holder and the licensor of the
 
 ## Credit for a summary
 
-A summary is the editorial work of aetelier.xyz. Convective Numerical Systems LLC holds its copyright. Reuse of a summary, whole or adapted, carries this credit:
+A summary is the editorial work of aetelier.xyz. Convective Systems, L.L.C. holds its copyright. Reuse of a summary, whole or adapted, carries this credit:
 
-> [Scientific, Engineering or Application] summary of "[title of the work]" by aetelier.xyz, © Convective Numerical Systems LLC, episteme, https://github.com/aetelierxyz/episteme, licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+> [Scientific, Engineering or Application] summary of "[title of the work]" by aetelier.xyz, © Convective Systems, L.L.C., episteme, https://github.com/aetelierxyz/episteme, licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
 State the changes when the text was adapted.
 
 ## Third-party works
 
-- Convective Numerical Systems LLC claims no rights in third-party works.
+- Convective Systems, L.L.C. claims no rights in third-party works.
 - A work is hosted only when its license allows commercial reuse. Its copyright notice and license statement stay intact. Its card carries the credit line in `rights_attribution`.
 - Every other work is described by a card and linked to its publisher. Its text is not hosted.
 - An original abstract inside a card belongs to its rights holder. It appears only when `abstract_basis` clears it: under the license of a tier A work, or as arXiv metadata under CC0 1.0. The `Source:` line under the abstract states which.

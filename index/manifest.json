@@ -1,13 +1,13 @@
 {
   "name": "episteme",
-  "version": "0.0.2",
-  "tag": "v0.0.2",
-  "released": "2026-11-26",
+  "version": "0.0.3",
+  "tag": "v0.0.3",
+  "released": "2026-12-13",
   "schema_version": 1,
   "repository": "https://github.com/aetelierxyz/episteme",
   "site": "https://aetelier.xyz/docs/episteme/",
-  "base_url": "https://raw.githubusercontent.com/aetelierxyz/episteme/v0.0.2/",
-  "licensor": "Convective Numerical Systems LLC",
+  "base_url": "https://raw.githubusercontent.com/aetelierxyz/episteme/v0.0.3/",
+  "licensor": "Convective Systems, L.L.C.",
   "contact": "support@aetelier.xyz",
   "counts": {
     "works": 22,
@@ -38,8 +38,8 @@
     {
       "path": "schema/work.schema.json",
       "role": "schema",
-      "bytes": 8193,
-      "sha256": "a21fb4d081f9eb11485e8d64a3b138730c839cad59c7f362903a7f5d14556ca4"
+      "bytes": 8186,
+      "sha256": "6460f310d17d3cc79ecd8a8a535fa9ce7375720c3353b91dcdf5bd8d7c92ae59"
     },
     {
       "path": "schema/topics.json",
@@ -50,14 +50,14 @@
     {
       "path": "AGENTS.md",
       "role": "agent-rules",
-      "bytes": 2122,
-      "sha256": "5dbe18cc030208ab13f97c40bff72cacb9ffe501078b6e319d799d29c761c869"
+      "bytes": 2115,
+      "sha256": "4ad3d159cfd12ec520e237e0303b986fac035b0936d59f1b83d5beb793918ce8"
     },
     {
       "path": "LICENSE.md",
       "role": "license-map",
-      "bytes": 4885,
-      "sha256": "69f4e963f04aba77f1957b2e6951ff1988cdbdb877bef310520a0e0f0f8cc00c"
+      "bytes": 4849,
+      "sha256": "1e41b195581b41d3685ebb25545b5a8f660a4d398e823d0a3248d73790375a21"
     }
   ],
   "works": [
@@ -65,8 +65,8 @@
       "id": "albers_2026_open",
       "card": {
         "path": "works/albers_2026_open/card.md",
-        "bytes": 1643,
-        "sha256": "362e3b367cb4fefb66afd15a6173f200ea920fde6c0c4d2f674399aed6887b2f"
+        "bytes": 1637,
+        "sha256": "8f82653b840a333a672f936f81bfb60b8627aa8efa1786e452e0af9edf5f243c"
       },
       "hosted": []
     },
@@ -74,8 +74,8 @@
       "id": "arjovsky_2017_wasserstein",
       "card": {
         "path": "works/arjovsky_2017_wasserstein/card.md",
-        "bytes": 2089,
-        "sha256": "5ea02c94e8adf763f228cfc8337cf4ed52ef23aa81fc77fb2335aa55dfb4d218"
+        "bytes": 2083,
+        "sha256": "4022181aca86060fd717bf1b75a8a65cf86d50a21e180f03a21dc0a71fee5795"
       },
       "hosted": []
     },
@@ -83,8 +83,8 @@
       "id": "berti_2025_tlob",
       "card": {
         "path": "works/berti_2025_tlob/card.md",
-        "bytes": 3623,
-        "sha256": "271c2f0cd6a7cf6c67f5496a503e61f69a9799cb7b4388f1dc26da606b501cf2"
+        "bytes": 3617,
+        "sha256": "269cd9fa03cfb22697ed7b8d3c3578b2a8321950958c11d90571c872975a3b22"
       },
       "hosted": []
     },
@@ -92,8 +92,8 @@
       "id": "bouchaud_2018_trades",
       "card": {
         "path": "works/bouchaud_2018_trades/card.md",
-        "bytes": 1642,
-        "sha256": "78422008f926a91db2d848b843236d9659214eb820db605f7ff3e9e523cc87d7"
+        "bytes": 1636,
+        "sha256": "f4e82dd88cd35edb01a0de53815c5cc48cd642561485421bb90f688d70b19b14"
       },
       "hosted": []
     },
@@ -101,8 +101,8 @@
       "id": "briola_2025_deep",
       "card": {
         "path": "works/briola_2025_deep/card.md",
-        "bytes": 3533,
-        "sha256": "05f6ea3b04fd8ceaf8a757d6846bd4e233245a3c6b573a69dc72af8492fa7fcc"
+        "bytes": 3527,
+        "sha256": "2feb39c85927a86dafcdd2cac964f6aa204cb59d628918fa9f592a3fd412bd20"
       },
       "hosted": []
     },
@@ -110,8 +110,8 @@
       "id": "coletta_2021_towards",
       "card": {
         "path": "works/coletta_2021_towards/card.md",
-        "bytes": 3720,
-        "sha256": "ff6b539e57915746cbe55f3c6d2c468234c02589fd0e4b79ca401278df2ad4b3"
+        "bytes": 3714,
+        "sha256": "1907f379f1a5ddd643475217e0a8c74c2be266b124f1c1a85536af51b608038b"
       },
       "hosted": []
     },
@@ -119,8 +119,8 @@
       "id": "eckmann_1987_recurrence",
       "card": {
         "path": "works/eckmann_1987_recurrence/card.md",
-        "bytes": 1480,
-        "sha256": "cef564989157a0d30da8db4a24111b17e62dfd701bf837cf34eb4787efbbfdd2"
+        "bytes": 1474,
+        "sha256": "cfaa7129f0e1362342f57ac363f47414b201374f469ef729125d0c8d1bdc0bda"
       },
       "hosted": []
     },
@@ -128,8 +128,8 @@
       "id": "jiang_2012_introduction",
       "card": {
         "path": "works/jiang_2012_introduction/card.md",
-        "bytes": 1451,
-        "sha256": "f5145e1153178096ac612b21afdb2ddd615f6e9f8ce74ae00e1c93021122e18a"
+        "bytes": 1445,
+        "sha256": "59b360b2e3deb36699a2c0fd7835a2c2b5bd910e18344def4dd86a02145016c5"
       },
       "hosted": []
     },
@@ -137,8 +137,8 @@
       "id": "lau_2026_funding",
       "card": {
         "path": "works/lau_2026_funding/card.md",
-        "bytes": 1483,
-        "sha256": "4f631df4a0d15b9a8efbdbea87379ab1a95587b92be3660e447ce85090f0d56c"
+        "bytes": 1477,
+        "sha256": "c6425cfc8da1e03a13e1975f50afaf5bfb15cb6226e81ab603e1321bab75e764"
       },
       "hosted": []
     },
@@ -146,8 +146,8 @@
       "id": "lucchese_2024_short_term",
       "card": {
         "path": "works/lucchese_2024_short_term/card.md",
-        "bytes": 3373,
-        "sha256": "02028f1323e934a156fcdd769420b4fd50b4f296426a557c6b7985f0b481ee8e"
+        "bytes": 3367,
+        "sha256": "cd6d3160fee1339252a4c02f0313bc0e53e4099db2601b979ba59baa0c51480f"
       },
       "hosted": [
         {
@@ -162,8 +162,8 @@
       "id": "makarov_2020_trading",
       "card": {
         "path": "works/makarov_2020_trading/card.md",
-        "bytes": 1685,
-        "sha256": "32762ec90c416baac6069ca74c76a1855abd101e22e23970600f80f44247a130"
+        "bytes": 1679,
+        "sha256": "11c66e183207856be4320f3bfa7c203b9d1b77e203d9f8d1b137205bc08c20f7"
       },
       "hosted": []
     },
@@ -171,8 +171,8 @@
       "id": "marwan_2007_recurrence",
       "card": {
         "path": "works/marwan_2007_recurrence/card.md",
-        "bytes": 3515,
-        "sha256": "1e6aca0e01eae3f43849a65076abebbf6388f78862d50b267b56271727a8b065"
+        "bytes": 3509,
+        "sha256": "208251d96aa14a05c443c32e654d18c351837f7602393d24b079f64e65384486"
       },
       "hosted": []
     },
@@ -180,8 +180,8 @@
       "id": "milgrom_1982_information",
       "card": {
         "path": "works/milgrom_1982_information/card.md",
-        "bytes": 1411,
-        "sha256": "0c6f76e7461518695c4e4b3a66af411f701421196e6d4e0f9f3f701101ad8d21"
+        "bytes": 1405,
+        "sha256": "89d0ef76c8a11b4311b7d4cbca8a59cf9b038d7c817fe59b649155fd50356fce"
       },
       "hosted": []
     },
@@ -189,8 +189,8 @@
       "id": "nedic_2020_distributed",
       "card": {
         "path": "works/nedic_2020_distributed/card.md",
-        "bytes": 1652,
-        "sha256": "57fe6c86859dda4305e5c248b9e0627544bc137b3e98df8eadaf3d5fbad6b24c"
+        "bytes": 1646,
+        "sha256": "463c82f2ff378d68b28d46165c5952aea7396afd6a80716a68eda48eeb8166d9"
       },
       "hosted": []
     },
@@ -198,8 +198,8 @@
       "id": "olfati_saber_2004_consensus",
       "card": {
         "path": "works/olfati_saber_2004_consensus/card.md",
-        "bytes": 1761,
-        "sha256": "7871125315b90b78b2136424d10d71ca6553690633682b3ac508a8ff2ca3bb12"
+        "bytes": 1755,
+        "sha256": "e75366e641a7d08d7d56407722822bfa3fcc9404dcdff34d2df79ac83c6399de"
       },
       "hosted": []
     },
@@ -207,8 +207,8 @@
       "id": "olfati_saber_2007_consensus",
       "card": {
         "path": "works/olfati_saber_2007_consensus/card.md",
-        "bytes": 1892,
-        "sha256": "dc2bfe3f6e9e2ab396f0836c3b1948bebf721c95f23ce683b141674e84e7134c"
+        "bytes": 1886,
+        "sha256": "11c256dce272a453e632c59824b95c96a010928c84a3a4b9ae9fca679cfb1e8d"
       },
       "hosted": []
     },
@@ -216,8 +216,8 @@
       "id": "ozaki_1979_maximum",
       "card": {
         "path": "works/ozaki_1979_maximum/card.md",
-        "bytes": 1443,
-        "sha256": "2fbf597a430d81d55906df4db674cb609cd18953af9dc03fab0c7edacdab0f61"
+        "bytes": 1437,
+        "sha256": "13e9f95da0538162a8e638dac12d6422c7bca05b7d021d39cab815aeb798b11d"
       },
       "hosted": []
     },
@@ -225,8 +225,8 @@
       "id": "ratcliffe_2019_win",
       "card": {
         "path": "works/ratcliffe_2019_win/card.md",
-        "bytes": 1695,
-        "sha256": "07e87f725ed5877aa4e9fb8c82ea3929cdccf08138cb38d60e8d2da2f971ec8b"
+        "bytes": 1689,
+        "sha256": "756b96159b6100ba920b844835746dbe01b2a4e586b089b97d3e40a347240413"
       },
       "hosted": []
     },
@@ -234,8 +234,8 @@
       "id": "safa_2024_stock",
       "card": {
         "path": "works/safa_2024_stock/card.md",
-        "bytes": 2078,
-        "sha256": "2f5bfe21ecedea9eed438fbfedc9c087bc708306f09fc9f61b6f139829becfe5"
+        "bytes": 2072,
+        "sha256": "3046835d5306663156a0f8f617fcefa52e6a47811fcb521e84768d780d9bb2ac"
       },
       "hosted": []
     },
@@ -243,8 +243,8 @@
       "id": "shabani_2023_predicting",
       "card": {
         "path": "works/shabani_2023_predicting/card.md",
-        "bytes": 3335,
-        "sha256": "cbbbcbf83cee12bc0724f3b53a76d5d78ad1f4092eda5bff916ddf1ac8669bc9"
+        "bytes": 3329,
+        "sha256": "59c458ae4b2182088c13eee9eca0a1cdfb362643063e1e44ee860143e60b8d8f"
       },
       "hosted": [
         {
@@ -259,8 +259,8 @@
       "id": "xiao_2025_lit",
       "card": {
         "path": "works/xiao_2025_lit/card.md",
-        "bytes": 3224,
-        "sha256": "7af960445cd039a0ba9e30f9495b0746947b49cf0a6e29564d225ee8080cb22e"
+        "bytes": 3218,
+        "sha256": "6fb17b433b35ae47a4c0cef70a4a3b5c84f1db3add572e88c3f841afc135badc"
       },
       "hosted": [
         {
@@ -275,8 +275,8 @@
       "id": "zhang_2019_deeplob",
       "card": {
         "path": "works/zhang_2019_deeplob/card.md",
-        "bytes": 3098,
-        "sha256": "3a1dc4e69f5b8593bd8b0dfb4126b7ca2844fa47fdc98b9a9860a350eeb3e99d"
+        "bytes": 3092,
+        "sha256": "911cd5bfea6f17665ca10ff442799dc86c765a98d54845be2385854b7c40f3b7"
       },
       "hosted": []
     }

@@ -38,13 +38,13 @@ One rule holds everywhere: a full text is present only if commercial reuse is pe
 # Use
 
 - Agents: read `AGENTS.md`, then `index/manifest.json`, then `index/catalog.jsonl`.
-- Pinned address of any file: `https://raw.githubusercontent.com/aetelierxyz/episteme/<tag>/<path>`. Releases are tagged `v` plus the version, as in `v0.0.2`.
+- Pinned address of any file: `https://raw.githubusercontent.com/aetelierxyz/episteme/<tag>/<path>`. Releases are tagged `v` plus the version, as in `v0.0.3`.
 - Humans: open https://aetelier.xyz/docs/episteme/ or `index/catalog.md`.
 - Validate a copy: `uv run tools/episteme.py check`
 
 # Rights and removal
 
-Each license was read at the source on the date recorded in the card. The data is best effort and is not legal advice. Convective Numerical Systems LLC claims no rights in third-party works.
+Each license was read at the source on the date recorded in the card. The data is best effort and is not legal advice. Convective Systems, L.L.C. claims no rights in third-party works.
 
 Rights holders: write to support@aetelier.xyz. Removal within 5 business days.
 
@@ -91,4 +91,4 @@ Set `rights_hold: true` when two sources state different rights. A work on hold 
 
 # License
 
-See `LICENSE.md`. Card summaries: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © Convective Numerical Systems LLC, credit to aetelier.xyz. Card front matter, index, schema and documentation: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Tools: [MIT](https://opensource.org/license/mit), © Convective Numerical Systems LLC. Each hosted work and each abstract: its own terms, stated and linked in its card.
+See `LICENSE.md`. Card summaries: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © Convective Systems, L.L.C., credit to aetelier.xyz. Card front matter, index, schema and documentation: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Tools: [MIT](https://opensource.org/license/mit), © Convective Systems, L.L.C. Each hosted work and each abstract: its own terms, stated and linked in its card.
