@@ -497,7 +497,7 @@ def test_card_license_notice_must_match(tmp_path: Path) -> None:
 
 
 def test_card_license_notice_names_the_licensor() -> None:
-    assert "© Convective Numerical Systems LLC" in episteme.NOTICE
+    assert "© Convective Systems, L.L.C." in episteme.NOTICE
 
 
 def test_card_license_section_is_required(tmp_path: Path) -> None:
@@ -682,7 +682,7 @@ def test_manifest_pins_the_release_and_hashes_files(tmp_path: Path) -> None:
     assert data["tag"] == "v0.0.1"
     assert data["released"] == "2026-11-25"
     assert data["schema_version"] == 1
-    assert data["licensor"] == "Convective Numerical Systems LLC"
+    assert data["licensor"] == "Convective Systems, L.L.C."
     assert data["base_url"] == (
         "https://raw.githubusercontent.com/aetelierxyz/episteme/v0.0.1/"
     )
@@ -724,7 +724,7 @@ def test_reuse_map_covers_cards_abstracts_and_hosted_files() -> None:
         abstract_included=True,
     )
     reuse = episteme.reuse_toml([hosted, shared, preprint(id="poe_2022_sample")], 2026)
-    own = "2026 Convective Numerical Systems LLC"
+    own = "2026 Convective Systems, L.L.C."
     assert f'SPDX-FileCopyrightText = "{own}"' in reuse
     assert 'path = ["tools/**"]' in reuse
     assert '".github/**", "schema/**", "index/**"' in reuse

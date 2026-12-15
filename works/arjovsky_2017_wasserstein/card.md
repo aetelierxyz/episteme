@@ -66,4 +66,4 @@ Not yet written.
 
 ## Card license
 
-Summaries: © Convective Numerical Systems LLC, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Front matter: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The work keeps the license in `rights_license`.
+Summaries: © Convective Systems, L.L.C., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Front matter: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The work keeps the license in `rights_license`.

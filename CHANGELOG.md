@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.3 - 2026-12-13
+
+- The copyright holder and licensor is Convective Systems, L.L.C., the operator of aetelier.xyz.
+
 ## 0.0.2 - 2026-11-26
 
 - Catalog pages moved to https://aetelier.xyz/docs/episteme/.
