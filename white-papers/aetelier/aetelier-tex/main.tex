@@ -1,0 +1,222 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{aetelier}
+
+\paperid{aetelier-wp-0000}
+\paperversion{0.1}
+\paperdate{December 2026}
+\paperyear{2026}
+
+\begin{document}
+
+\aeteliertitle{White Paper Title}
+
+\author{\IEEEauthorblockN{1\textsuperscript{st} Given Name Surname}
+\aetelieraffiliation{City, Country}{email address or ORCID}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} Given Name Surname}
+\aetelieraffiliation{City, Country}{email address or ORCID}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+}
+
+\maketitle
+
+\begin{abstract}
+This document is the model and instructions for white papers published by aetelier.xyz.
+It and the IEEEtran.cls file, together with the aetelier.sty package, define the components of
+a paper: title, banner, text, heads, figures, tables and references. Do not use symbols,
+special characters, footnotes or math in the title or the abstract.
+\end{abstract}
+
+\begin{IEEEkeywords}
+aetelier, white paper, template, formatting, style
+\end{IEEEkeywords}
+
+\section{Introduction}
+This document is the model and instructions for aetelier.xyz white papers. Its layout is the
+\aetelierbasis{}, kept unchanged, with the aetelier.xyz banner, first page note and colophon
+added by the aetelier.sty package. Each paper is published under
+\path{white-papers/aetelier/}, in a folder named
+\path{<paper>-v<major>.<minor>}.
+
+\section{Ease of Use}
+
+\subsection{Maintaining the Integrity of the Specifications}
+
+The IEEEtran class file formats the paper and styles the text. All margins, column widths,
+line spaces and text fonts are prescribed; do not alter them. The aetelier.sty package adds
+branding only: the series banner above the title, the publication note in the first footnote,
+link colors and the colophon. Set the paper identifier, version and date with
+\verb|\paperid|, \verb|\paperversion|, \verb|\paperdate| and \verb|\paperyear| in the preamble.
+
+\section{Prepare Your Paper Before Styling}
+Before you format the paper, write and save the content as a separate text file. Complete all
+content and organizational editing before formatting. Sections \ref{AA}--\ref{SCM} below cover
+proofreading, spelling and grammar.
+
+Keep text and graphic files separate until after the text has been formatted and styled. Do not
+number text heads---{\LaTeX} will do that for you.
+
+\subsection{Abbreviations and Acronyms}\label{AA}
+Define abbreviations and acronyms the first time they are used in the text, even after they have
+been defined in the abstract. Abbreviations such as SI, ac, dc and rms do not have to be defined.
+Do not use abbreviations in the title or heads unless they are unavoidable.
+
+\subsection{Units}
+\begin{itemize}
+\item Use SI units. State the unit of every reported quantity, including time scales, rates and
+currency, for example ``ms'', ``events/s'' or ``USD''.
+\item Do not mix complete spellings and abbreviations of units: ``events per second'' or
+``events/s'', not ``events/second''.
+\item Use a zero before decimal points: ``0.25'', not ``.25''.
+\end{itemize}
+
+\subsection{Equations}
+Number equations consecutively. To make equations more compact, you may use the solidus
+(~/~), the exp function or appropriate exponents. Italicize Roman symbols for quantities and
+variables, but not Greek symbols. Use a long dash rather than a hyphen for a minus sign.
+Punctuate equations with commas or periods when they are part of a sentence, as in:
+\begin{equation}
+a+b=\gamma\label{eq}
+\end{equation}
+
+Define the symbols of an equation before or immediately after the equation. Use
+``\eqref{eq}'', not ``Eq.~\eqref{eq}'' or ``equation \eqref{eq}'', except at the beginning of a
+sentence: ``Equation \eqref{eq} is \ldots''
+
+\subsection{\LaTeX-Specific Advice}
+
+Use ``soft'' cross references (e.g., \verb|\eqref{Eq}|) instead of ``hard'' references
+(e.g., \verb|(1)|). Sections, equations, figures and citations can then be combined or reordered
+without editing the file line by line.
+
+Do not use the \verb|{eqnarray}| environment. Use \verb|{align}| or \verb|{IEEEeqnarray}|
+instead. The \verb|{eqnarray}| environment leaves unsightly spaces around relation symbols.
+
+The \verb|{subequations}| environment increments the main equation counter even when no
+equation numbers are displayed.
+
+{\BibTeX} reads bibliographic data from .bib files. Keep every reference of a paper in its own
+\texttt{references.bib}, and commit that file with the paper.
+
+If the same label is assigned to a subsubsection and a table, Table I may be cross referenced as
+Table IV-B3. A \verb|\label| placed before the command that updates its counter picks up the
+last counter instead. In particular, a \verb|\label| command should not go before the caption of
+a figure or a table.
+
+Do not use \verb|\nonumber| inside the \verb|{array}| environment. It will not stop equation
+numbers inside \verb|{array}| and it may stop a wanted equation number in the surrounding
+equation.
+
+\subsection{Some Common Mistakes}\label{SCM}
+\begin{itemize}
+\item The word ``data'' is plural, not singular.
+\item The subscript for a constant such as $\mu_{0}$ is zero with subscript formatting, not a
+lowercase letter ``o''.
+\item When quotation marks are used, instead of a bold or italic typeface, to highlight a word or
+phrase, punctuation appears outside of the quotation marks. A parenthetical phrase at the end of a
+sentence is punctuated outside of the closing parenthesis (like this). (A parenthetical sentence
+is punctuated within the parentheses.)
+\item A graph within a graph is an ``inset'', not an ``insert''. The word ``alternatively'' is
+preferred to ``alternately'' unless something alternates.
+\item Do not use the word ``essentially'' to mean ``approximately'' or ``effectively''.
+\item Be aware of the different meanings of the homophones ``affect'' and ``effect'',
+``complement'' and ``compliment'', ``discreet'' and ``discrete'', ``principal'' and
+``principle''.
+\item Do not confuse ``imply'' and ``infer''.
+\item The prefix ``non'' is not a word; join it to the word it modifies, usually without a hyphen.
+\item There is no period after the ``et'' in the Latin abbreviation ``et al.''.
+\item The abbreviation ``i.e.'' means ``that is'', and the abbreviation ``e.g.'' means ``for
+example''.
+\end{itemize}
+An excellent style manual for science writers is \cite{b7}.
+
+\subsection{Authors and Affiliations}
+\textbf{The class file is designed for, but not limited to, six authors.} At least one author is
+required. List author names from left to right and then down to the next line. Authors of
+aetelier.xyz use \verb|\aetelieraffiliation|, which takes the city and country and the email
+or ORCID, and prints aetelier.xyz and \aetelierentity{}. External authors use a plain \verb|\IEEEauthorblockA|.
+
+\subsection{Identify the Headings}
+Headings organize the paper. Component heads, such as Acknowledgment and References, are not
+topically subordinate to each other and are unnumbered. Text heads organize the topics
+hierarchically. If there are two or more sub-topics, use the next level head; if there are not at
+least two sub-topics, do not introduce subheads.
+
+\subsection{Figures and Tables}
+\paragraph{Positioning Figures and Tables} Place figures and tables at the top and bottom of
+columns. Avoid placing them in the middle of columns. Large figures and tables may span both
+columns with \verb|figure*| and \verb|table*|. Figure captions go below the figures; table heads
+go above the tables. Insert figures and tables after they are cited in the text. Use the
+abbreviation ``Fig.~\ref{fig}'', even at the beginning of a sentence.
+
+\begin{table}[htbp]
+\caption{Table Type Styles}
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Table}&\multicolumn{3}{|c|}{\textbf{Table Column Head}} \\
+\cline{2-4}
+\textbf{Head} & \textbf{\textit{Table column subhead}}& \textbf{\textit{Subhead}}& \textbf{\textit{Subhead}} \\
+\hline
+copy& More table copy$^{\mathrm{a}}$& &  \\
+\hline
+\multicolumn{4}{l}{$^{\mathrm{a}}$Sample of a Table footnote.}
+\end{tabular}
+\label{tab1}
+\end{center}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\draw[aetelier, line width=0.6pt, rounded corners=2pt] (0,0) rectangle (0.9\columnwidth,3.2cm);
+\node[aetelierlight, font=\footnotesize] at (0.45\columnwidth,1.6cm) {figure};
+\end{tikzpicture}
+\caption{Example of a figure caption.}
+\label{fig}
+\end{figure}
+
+Figure labels: use 8 point Times for figure labels. Use words rather than symbols or
+abbreviations for axis labels. Write the quantity ``Intensity'' or ``Intensity, $\lambda$'', not
+just ``$\lambda$''. Put units in parentheses: ``Intensity (events/s)'', not ``Intensity/events
+s$^{-1}$''. Do not label axes only with units.
+
+\section*{Acknowledgment}
+
+The preferred spelling of the word ``acknowledgment'' is without an ``e'' after the ``g''. Put
+funding acknowledgments in the first page note through the optional argument of
+\verb|\aetelierthanks|, or in this section.
+
+\section*{References}
+
+Number citations consecutively within brackets \cite{b1}. The sentence punctuation follows the
+bracket \cite{b2}. Refer simply to the reference number, as in \cite{b3}; do not use ``Ref.
+\cite{b3}'' or ``reference \cite{b3}'' except at the beginning of a sentence: ``Reference
+\cite{b3} was the first \ldots''
+
+Number footnotes separately in superscripts. Do not put footnotes in the abstract or reference
+list. Use letters for table footnotes.
+
+Unless there are six authors or more, give all authors' names; do not use ``et al.''. Papers
+that have not been published should be cited as ``unpublished'' \cite{b4}. Papers that have been
+accepted for publication should be cited as ``in press'' \cite{b5}. Capitalize only the first
+word in a paper title, except for proper nouns and element symbols. For translated papers, give
+the English citation first, followed by the original citation \cite{b6}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\aeteliercolophon
+
+\vspace{12pt}
+{\color{red}
+aetelier.xyz white paper templates contain guidance text for composing and formatting papers.
+Remove all template text from a paper before it is published.}
+
+\end{document}

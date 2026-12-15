@@ -1,0 +1,77 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{aetelier}[2026/12/15 v0.1 aetelier.xyz white paper template]
+
+\RequirePackage{cite}
+\RequirePackage{amsmath,amssymb,amsfonts}
+\RequirePackage{algorithmic}
+\RequirePackage{graphicx}
+\RequirePackage{textcomp}
+\RequirePackage{xcolor}
+\RequirePackage{tikz}
+
+\definecolor{aetelier}{HTML}{1F3A5F}
+\definecolor{aetelierlight}{HTML}{6B7F99}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\newcommand{\aetelierseries}{aetelier.xyz White Paper Series}
+\newcommand{\aetelierentity}{Convective Systems, L.L.C.}
+\newcommand{\aetelierbasis}{Official IEEE Conference Template}
+
+\def\@aetelierid{aetelier-xxxx}
+\def\@aetelierversion{0.0}
+\def\@aetelierdate{\today}
+\def\@aetelieryear{\the\year}
+\newcommand{\paperid}[1]{\gdef\@aetelierid{#1}}
+\newcommand{\paperversion}[1]{\gdef\@aetelierversion{#1}}
+\newcommand{\paperdate}[1]{\gdef\@aetelierdate{#1}}
+\newcommand{\paperyear}[1]{\gdef\@aetelieryear{#1}}
+\newcommand{\aetelierid}{\@aetelierid}
+\newcommand{\aetelierversion}{\@aetelierversion}
+\newcommand{\aetelierdate}{\@aetelierdate}
+\newcommand{\aetelieryear}{\@aetelieryear}
+
+\newcommand{\aetelierurl}{\href{https://aetelier.xyz}{aetelier.xyz}}
+
+\newcommand{\aetelierbanner}{%
+  {\footnotesize\color{aetelier}\textsc{\aetelierseries}\enspace\textbar\enspace
+   \texttt{\aetelierid}\enspace\textbar\enspace v\aetelierversion\enspace\textbar\enspace\aetelierdate}}
+
+\newcommand{\aetelierthanks}[1][]{%
+  \thanks{\aetelierseries, \texttt{\aetelierid}, version \aetelierversion.
+  Published by \aetelierentity{} at \aetelierurl.
+  \copyright~\aetelieryear{} \aetelierentity{}
+  Typeset with the aetelier-tex template, based on the \aetelierbasis.
+  #1}}
+
+\newcommand{\aeteliertitle}[1]{%
+  \hypersetup{pdftitle={#1}}%
+  \title{\aetelierbanner\\[0.6ex]#1\aetelierthanks}}
+
+\newcommand{\aetelieraffiliation}[2]{%
+  \IEEEauthorblockA{\textit{aetelier.xyz} \\
+  \textit{\aetelierentity}\\
+  #1 \\
+  #2}}
+
+\newcommand{\aeteliercolophon}{%
+  \par\vspace{12pt}
+  {\footnotesize\color{aetelierlight}
+  \noindent\rule{\columnwidth}{0.4pt}\par\vspace{2pt}
+  \noindent\aetelierseries{} \texttt{\aetelierid}, v\aetelierversion.
+  \copyright~\aetelieryear{} \aetelierentity{}, \aetelierurl.
+  Layout based on the \aetelierbasis{} (IEEEtran, conference mode).\par}}
+
+\RequirePackage[hyphens]{url}
+\RequirePackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=aetelier,
+  citecolor=aetelier,
+  urlcolor=aetelier,
+  pdfcreator={aetelier-tex},
+  pdfsubject={\aetelierseries}
+}
+
+\endinput
