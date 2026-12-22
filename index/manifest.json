@@ -1,23 +1,23 @@
 {
   "name": "episteme",
-  "version": "0.0.3",
-  "tag": "v0.0.3",
-  "released": "2026-12-13",
+  "version": "0.0.4",
+  "tag": "v0.0.4",
+  "released": "2026-12-22",
   "schema_version": 1,
   "repository": "https://github.com/aetelierxyz/episteme",
   "site": "https://aetelier.xyz/docs/episteme/",
-  "base_url": "https://raw.githubusercontent.com/aetelierxyz/episteme/v0.0.3/",
+  "base_url": "https://raw.githubusercontent.com/aetelierxyz/episteme/v0.0.4/",
   "licensor": "Convective Systems, L.L.C.",
   "contact": "support@aetelier.xyz",
   "counts": {
-    "works": 22,
-    "tier_a": 4,
-    "tier_b": 3,
-    "tier_c": 15,
+    "works": 37,
+    "tier_a": 5,
+    "tier_b": 5,
+    "tier_c": 27,
     "hosted_files": 3,
-    "abstracts": 9,
+    "abstracts": 18,
     "summaries": {
-      "pending": 22,
+      "pending": 37,
       "draft": 0,
       "reviewed": 0
     }
@@ -26,32 +26,32 @@
     {
       "path": "index/catalog.jsonl",
       "role": "catalog",
-      "bytes": 30067,
-      "sha256": "44b22035be10697fc1714884325d21800a97e86c0b99d8627b0b4beef0443bd5"
+      "bytes": 51008,
+      "sha256": "4c7cd9cc0f695d285fe551c643c9301832068d45e41bd6ac37ab4949a3d13ae3"
     },
     {
       "path": "index/catalog.md",
       "role": "catalog-table",
-      "bytes": 7831,
-      "sha256": "a0c1769cfcc5d54fa68e280ba66b04cbd12b8467db1283523c889178c387f382"
+      "bytes": 12091,
+      "sha256": "72d4d9dcfa35ad7d4640ce6be47ae7ac6c19a128b676fec3ae9ebece2bd39df0"
     },
     {
       "path": "schema/work.schema.json",
       "role": "schema",
       "bytes": 8186,
-      "sha256": "6460f310d17d3cc79ecd8a8a535fa9ce7375720c3353b91dcdf5bd8d7c92ae59"
+      "sha256": "8c5266b7ae63daa5f82dc0f04d7dedd3894e06ae17c4ea41255e6895060e84d2"
     },
     {
       "path": "schema/topics.json",
       "role": "topics",
-      "bytes": 3301,
-      "sha256": "e6ef2d0201fad1c123c51ed1d827e18a9b15aee4d164004d9450785d05e40189"
+      "bytes": 3508,
+      "sha256": "a0150f4208248dfee5def8437f3a1056bf44e381411e48c6b7a383418bc989f5"
     },
     {
       "path": "AGENTS.md",
       "role": "agent-rules",
       "bytes": 2115,
-      "sha256": "4ad3d159cfd12ec520e237e0303b986fac035b0936d59f1b83d5beb793918ce8"
+      "sha256": "f0c1a9aaa94c841dbfb71c5b48984169711bc5004bfc7e3540334deecb3f4b57"
     },
     {
       "path": "LICENSE.md",
@@ -71,6 +71,15 @@
       "hosted": []
     },
     {
+      "id": "albrecht_2024_multi_agent",
+      "card": {
+        "path": "works/albrecht_2024_multi_agent/card.md",
+        "bytes": 1727,
+        "sha256": "7ec868a3a653f716e39ecd7886cb48a938e463d2b3f4e686f9d41c0094877a6f"
+      },
+      "hosted": []
+    },
+    {
       "id": "arjovsky_2017_wasserstein",
       "card": {
         "path": "works/arjovsky_2017_wasserstein/card.md",
@@ -80,11 +89,29 @@
       "hosted": []
     },
     {
+      "id": "bacry_2015_hawkes",
+      "card": {
+        "path": "works/bacry_2015_hawkes/card.md",
+        "bytes": 2716,
+        "sha256": "8809e7834bad01b81bc40843a04067e8407cbd2b0701fdcf39dbd9ea521311a7"
+      },
+      "hosted": []
+    },
+    {
       "id": "berti_2025_tlob",
       "card": {
         "path": "works/berti_2025_tlob/card.md",
         "bytes": 3617,
         "sha256": "269cd9fa03cfb22697ed7b8d3c3578b2a8321950958c11d90571c872975a3b22"
+      },
+      "hosted": []
+    },
+    {
+      "id": "blanchard_2017_machine",
+      "card": {
+        "path": "works/blanchard_2017_machine/card.md",
+        "bytes": 1734,
+        "sha256": "5af978c1d533a4897aaef707caa493fbd884d3ec66735f5b8ab9ad61330e4e39"
       },
       "hosted": []
     },
@@ -107,11 +134,47 @@
       "hosted": []
     },
     {
+      "id": "brown_2002_time_rescaling",
+      "card": {
+        "path": "works/brown_2002_time_rescaling/card.md",
+        "bytes": 1836,
+        "sha256": "12104ff07aed7336eb4f8b6155f6b6844a37e36b6edd3f458784cad46acd222c"
+      },
+      "hosted": []
+    },
+    {
+      "id": "chen_2026_federated",
+      "card": {
+        "path": "works/chen_2026_federated/card.md",
+        "bytes": 3452,
+        "sha256": "4a151234a0267e12ff8030c115c92e961aa3bd252ca67efd53d1cac78d401d2b"
+      },
+      "hosted": []
+    },
+    {
       "id": "coletta_2021_towards",
       "card": {
         "path": "works/coletta_2021_towards/card.md",
         "bytes": 3714,
         "sha256": "1907f379f1a5ddd643475217e0a8c74c2be266b124f1c1a85536af51b608038b"
+      },
+      "hosted": []
+    },
+    {
+      "id": "collins_2021_exploiting",
+      "card": {
+        "path": "works/collins_2021_exploiting/card.md",
+        "bytes": 3591,
+        "sha256": "1d0629518b253de62555099d76d8657489c2417e8be9485e524cffff07b18cc1"
+      },
+      "hosted": []
+    },
+    {
+      "id": "di_lorenzo_2016_next",
+      "card": {
+        "path": "works/di_lorenzo_2016_next/card.md",
+        "bytes": 3274,
+        "sha256": "8af14fefca1c8277220f9c4635708ce036a18e5b8cc4e1e0df6e9380260fbaa0"
       },
       "hosted": []
     },
@@ -134,11 +197,29 @@
       "hosted": []
     },
     {
+      "id": "krause_2025_probabilistic",
+      "card": {
+        "path": "works/krause_2025_probabilistic/card.md",
+        "bytes": 3544,
+        "sha256": "9d09984ad52997819db58acd26d707b7c6c4e54e462696f6a67f7e1bdd59d46e"
+      },
+      "hosted": []
+    },
+    {
       "id": "lau_2026_funding",
       "card": {
         "path": "works/lau_2026_funding/card.md",
         "bytes": 1477,
         "sha256": "c6425cfc8da1e03a13e1975f50afaf5bfb15cb6226e81ab603e1321bab75e764"
+      },
+      "hosted": []
+    },
+    {
+      "id": "laub_2015_hawkes",
+      "card": {
+        "path": "works/laub_2015_hawkes/card.md",
+        "bytes": 2280,
+        "sha256": "62fccad9dfbe94bc49fd06ebeafa6c1a64c5fabdbda0f929bf7092a1dc32b3a7"
       },
       "hosted": []
     },
@@ -168,6 +249,15 @@
       "hosted": []
     },
     {
+      "id": "mantegna_1999_hierarchical",
+      "card": {
+        "path": "works/mantegna_1999_hierarchical/card.md",
+        "bytes": 1690,
+        "sha256": "388627b6aab28dee52dc9842c004b90df44385d6c500e4fa3b688e8cead28cdc"
+      },
+      "hosted": []
+    },
+    {
       "id": "marwan_2007_recurrence",
       "card": {
         "path": "works/marwan_2007_recurrence/card.md",
@@ -182,6 +272,15 @@
         "path": "works/milgrom_1982_information/card.md",
         "bytes": 1405,
         "sha256": "89d0ef76c8a11b4311b7d4cbca8a59cf9b038d7c817fe59b649155fd50356fce"
+      },
+      "hosted": []
+    },
+    {
+      "id": "nedic_2017_achieving",
+      "card": {
+        "path": "works/nedic_2017_achieving/card.md",
+        "bytes": 3362,
+        "sha256": "fd9582e3d09767970a08d5558820bb96a73219d2ea28424fa1dd5a6c37c0be67"
       },
       "hosted": []
     },
@@ -222,6 +321,15 @@
       "hosted": []
     },
     {
+      "id": "pu_2021_push_pull",
+      "card": {
+        "path": "works/pu_2021_push_pull/card.md",
+        "bytes": 3791,
+        "sha256": "0e3c835482e578ed7068530b85fc871d9823c61dee876c9ba7f842b70f93852e"
+      },
+      "hosted": []
+    },
+    {
       "id": "ratcliffe_2019_win",
       "card": {
         "path": "works/ratcliffe_2019_win/card.md",
@@ -256,6 +364,24 @@
       ]
     },
     {
+      "id": "solana_research_institute_2026_financial",
+      "card": {
+        "path": "works/solana_research_institute_2026_financial/card.md",
+        "bytes": 1644,
+        "sha256": "16f176c8b6474b9b73b4c8c000324a28a0f0561f16fd9412dea3d13b91fc1805"
+      },
+      "hosted": []
+    },
+    {
+      "id": "xiao_2004_fast",
+      "card": {
+        "path": "works/xiao_2004_fast/card.md",
+        "bytes": 1706,
+        "sha256": "187d526d81573cfebcc9b64309adaf648989dd73cc4bbe59e1fc00931c8d8231"
+      },
+      "hosted": []
+    },
+    {
       "id": "xiao_2025_lit",
       "card": {
         "path": "works/xiao_2025_lit/card.md",
@@ -270,6 +396,15 @@
           "sha256": "dfa53739c2fcd9028098e4f47dbc35997584364b55d3d6a8321dab246e05617d"
         }
       ]
+    },
+    {
+      "id": "xin_2018_linear",
+      "card": {
+        "path": "works/xin_2018_linear/card.md",
+        "bytes": 2880,
+        "sha256": "787ff7b361eb08c399b4bd921a60dc33d202e1806c4da23b16e5432f2003ef06"
+      },
+      "hosted": []
     },
     {
       "id": "zhang_2019_deeplob",

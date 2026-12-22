@@ -11,8 +11,8 @@ authors:
 contact:
   - name: "Convective Systems, L.L.C."
     email: "support@aetelier.xyz"
-version: "0.0.3"
-date-released: "2026-12-13"
+version: "0.0.4"
+date-released: "2026-12-22"
 repository-code: "https://github.com/aetelierxyz/episteme"
 url: "https://aetelier.xyz/docs/episteme/"
 license-url: "https://github.com/aetelierxyz/episteme/blob/main/LICENSE.md"
