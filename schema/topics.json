@@ -26,6 +26,11 @@
       "definition": "Optimization solved by networked agents without a central coordinator."
     },
     {
+      "id": "federated-learning",
+      "label": "Federated learning",
+      "definition": "Learning of shared models across clients or workers that exchange updates and keep their data local."
+    },
+    {
       "id": "forecasting",
       "label": "Forecasting",
       "definition": "Prediction of future prices, returns or states of a series."

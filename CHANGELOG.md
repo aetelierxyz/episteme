@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.0.4 - 2026-12-22
+
+- 15 works added, 37 in total: distributed optimization, consensus, federated learning, point processes, reinforcement learning, market structure and Solana.
+- Topic `federated-learning` added, 22 terms in total.
+- Original abstracts of nine of the added works.
+
 ## 0.0.3 - 2026-12-13
 
 - The copyright holder and licensor is Convective Systems, L.L.C., the operator of aetelier.xyz.
